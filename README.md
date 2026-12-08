@@ -116,3 +116,16 @@
 <img width="1170" height="910" alt="rosen_trajectories" src="https://github.com/user-attachments/assets/2cc4cc59-9fdb-45e4-99ef-2d935dc2e376" />
 <img width="1040" height="910" alt="circle_trajectories" src="https://github.com/user-attachments/assets/34370ab9-4ea5-4cf7-ab0b-b13a52b6803f" />
 
+# Лабораторна 13
+# Блок-схема методів
+<img width="360" height="746" alt="image" src="https://github.com/user-attachments/assets/a1950d49-df9b-4a64-a7a4-b3db1c68c681" />
+
+# Скріни роботи програми та графіки
+<img width="583" height="503" alt="image" src="https://github.com/user-attachments/assets/dad58559-f7b5-44fc-bd04-86224a983b5a" />
+<img width="591" height="669" alt="image" src="https://github.com/user-attachments/assets/ab7277a3-fb37-47ec-a706-1395887641ca" />
+<img width="510" height="774" alt="image" src="https://github.com/user-attachments/assets/931531c6-2acc-4aad-b1c8-4ac79a10d3ad" />
+<img width="526" height="901" alt="image" src="https://github.com/user-attachments/assets/2bb79fd5-aaca-4d23-a450-525184574f1f" />
+<img width="1800" height="825" alt="paths_two_rules" src="https://github.com/user-attachments/assets/bde94328-36cd-4140-b827-5130c1f8b2fd" />
+<img width="975" height="900" alt="region_part1" src="https://github.com/user-attachments/assets/05165b7b-c3cf-46fa-bbf0-e4cb2018499c" />
+<img width="975" height="900" alt="region_part2" src="https://github.com/user-attachments/assets/cfee0ece-bbc5-4ee2-b0b1-26a55465a118" />
+
