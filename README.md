@@ -56,9 +56,11 @@
 # Лабораторна 7
 # Блок-схема методу січних
 <img width="563" height="788" alt="image" src="https://github.com/user-attachments/assets/14adfda7-b59f-4f23-a08c-3e0ed697cfb0" />
+<img width="1170" height="780" alt="secants" src="https://github.com/user-attachments/assets/a78c96a7-9390-4b52-a424-4d343a32c7ca" />
 
-# Скрін роботи програми та результати експерименту
+# Скрін роботи програми, результати експерименту та графік
 <img width="521" height="802" alt="image" src="https://github.com/user-attachments/assets/d54588d8-aadb-4fd4-9799-59857f98fb79" />
+<img width="1170" height="780" alt="image" src="https://github.com/user-attachments/assets/26c7c4ec-6903-4419-a11f-1a32ced7c613" />
 
 # Лабораторна 8
 # Блок-схема градієнтних методів
